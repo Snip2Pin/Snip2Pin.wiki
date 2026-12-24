@@ -39,7 +39,7 @@
 
 ### 反馈问题
 
-在 [GitHub Issues](https://github.com/Snip2Pin/Snip2Pin/issues) 说明应用版本、系统与桌面环境、复现步骤，以及预期和实际结果。涉及多屏或缩放时，补充显示器相对位置和系统缩放倍率。附图请使用虚构内容，不上传密码、私密聊天、真实截图原图或整个配置目录。
+在 [GitHub Issues](https://github.com/Idea2Crate/Snip2Pin/issues) 说明应用版本、系统与桌面环境、复现步骤，以及预期和实际结果。涉及多屏或缩放时，补充显示器相对位置和系统缩放倍率。附图请使用虚构内容，不上传密码、私密聊天、真实截图原图或整个配置目录。
 
 ## English
 
@@ -78,4 +78,4 @@ Narrow pins hide controls that do not fit; use the context menu or Home list. Se
 
 ### Report a problem
 
-Use [GitHub Issues](https://github.com/Snip2Pin/Snip2Pin/issues) with the app version, OS/desktop, reproduction steps, and expected versus actual results. For multi-monitor or scaling issues, include monitor arrangement and system scale settings. Use fictional examples; do not attach passwords, private conversations, private screen captures or entire configuration directories.
+Use [GitHub Issues](https://github.com/Idea2Crate/Snip2Pin/issues) with the app version, OS/desktop, reproduction steps, and expected versus actual results. For multi-monitor or scaling issues, include monitor arrangement and system scale settings. Use fictional examples; do not attach passwords, private conversations, private screen captures or entire configuration directories.

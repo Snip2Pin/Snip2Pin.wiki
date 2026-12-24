@@ -6,7 +6,7 @@
 
 ### 安装
 
-首个公开版本尚未发布。以下为准备中的发行格式，安装包上线后会出现在 [GitHub Releases](https://github.com/Snip2Pin/Snip2Pin/releases)。现在可先试用[网页演示](https://snip2pin.github.io/Snip2Pin/)，或按[贡献指南](https://github.com/Snip2Pin/Snip2Pin/blob/main/CONTRIBUTING.md#local-builds)从源码构建。
+在 [GitHub Releases](https://github.com/Idea2Crate/Snip2Pin/releases) 选择版本，展开 Assets，按下表下载安装包。也可以先试用[网页演示](https://idea2crate.github.io/Snip2Pin/)，或按[贡献指南](https://github.com/Idea2Crate/Snip2Pin/blob/main/CONTRIBUTING.md#本地构建)从源码构建。
 
 | 系统 | 选择安装包 | 安装方式 |
 | --- | --- | --- |
@@ -38,7 +38,7 @@ Linux 包基于 Ubuntu 24.04 / glibc 2.39，不保证旧发行版兼容。Arch L
 
 ### Install
 
-The first public release is not available yet. Planned packages will appear on [GitHub Releases](https://github.com/Snip2Pin/Snip2Pin/releases). For now, try the [web demo](https://snip2pin.github.io/Snip2Pin/) or follow [Contributing](https://github.com/Snip2Pin/Snip2Pin/blob/main/CONTRIBUTING.md#local-builds) to build from source.
+Choose a version on [GitHub Releases](https://github.com/Idea2Crate/Snip2Pin/releases), expand Assets and download the package for your system. You can also try the [web demo](https://idea2crate.github.io/Snip2Pin/) or [build from source](https://github.com/Idea2Crate/Snip2Pin/blob/main/CONTRIBUTING.md#本地构建).
 
 | System | Package | Installation |
 | --- | --- | --- |

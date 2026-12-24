@@ -10,8 +10,8 @@
 
 ---
 
-[在线体验 / Demo](https://snip2pin.github.io/Snip2Pin/)
+[在线体验 / Demo](https://idea2crate.github.io/Snip2Pin/)
 
-[源代码 / Source](https://github.com/Snip2Pin/Snip2Pin)
+[源代码 / Source](https://github.com/Idea2Crate/Snip2Pin)
 
-[版本与下载 / Releases](https://github.com/Snip2Pin/Snip2Pin/releases)
+[版本与下载 / Releases](https://github.com/Idea2Crate/Snip2Pin/releases)

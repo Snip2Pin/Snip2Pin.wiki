@@ -6,9 +6,9 @@
 
 Keep a function definition, a report or a task from a chat in view while you work. Snip2Pin is a small Rust screenshot-pinning app for macOS, Windows and Linux.
 
-[在线体验 / Try the demo](https://snip2pin.github.io/Snip2Pin/) · [源代码 / Source](https://github.com/Snip2Pin/Snip2Pin) · [版本与下载 / Releases](https://github.com/Snip2Pin/Snip2Pin/releases)
+[在线体验 / Try the demo](https://idea2crate.github.io/Snip2Pin/) · [源代码 / Source](https://github.com/Idea2Crate/Snip2Pin) · [版本与下载 / Releases](https://github.com/Idea2Crate/Snip2Pin/releases)
 
-![钉住上周指标，对照本周报表 / Last week's metrics pinned beside this week's report](https://github.com/Snip2Pin/Snip2Pin/raw/refs/heads/main/assets/readme/data-comparison.webp)
+![钉住上周指标，对照本周报表 / Last week's metrics pinned beside this week's report](https://github.com/Idea2Crate/Snip2Pin/raw/refs/heads/main/assets/readme/data-comparison.webp)
 
 *Rust/WASM 界面的实际截图，内容为虚构示例。网页演示使用模拟桌面，不读取真实屏幕。 / Actual Rust/WASM UI with fictional data. The demo uses a simulated desktop without reading your screen.*
 
@@ -25,12 +25,12 @@ Keep a function definition, a report or a task from a chat in view while you wor
 
 ## 当前状态 / Project status
 
-首个公开版本尚未发布，Releases 页面暂时没有公开安装包。Windows／Linux x64 的鼠标拖动与边角缩放仍有待完成交互验收；CI 通过不代表这些场景已经验收。本文档介绍当前功能与准备中的安装方式，实际下载以公开 Release 为准。
+[下载稳定版](https://github.com/Idea2Crate/Snip2Pin/releases/latest)，或在[全部版本](https://github.com/Idea2Crate/Snip2Pin/releases)中选择预发布版。需要识字和贴图编辑时，请选择包含这两项功能的版本（从 `1.0.0-alpha.1` 开始）。
 
-The first public release is not available yet. Mouse dragging and edge/corner resizing on Windows/Linux x64 still have pending interaction acceptance. Passing CI does not complete that acceptance. This guide covers current features and planned package installation; public Releases remain the source for downloads.
+[Download the stable release](https://github.com/Idea2Crate/Snip2Pin/releases/latest) or [browse all releases, including prereleases](https://github.com/Idea2Crate/Snip2Pin/releases). For text recognition and pin editing, choose a build that includes these features, available since `1.0.0-alpha.1`.
 
 ## 许可证 / License
 
-项目采用 [MIT 许可证](https://github.com/Snip2Pin/Snip2Pin/blob/main/LICENSE)。安装包保留项目许可证与第三方声明；依赖、字体等资源沿用各自许可证。
+项目采用 [MIT 许可证](https://github.com/Idea2Crate/Snip2Pin/blob/main/LICENSE)。安装包保留项目许可证与第三方声明；依赖、字体等资源沿用各自许可证。
 
 The project is MIT-licensed. Packages include the project license and third-party notices; dependencies and fonts retain their own licenses.
